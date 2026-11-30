@@ -1,7 +1,7 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2026-11-29 18:37 Chicago time · 324 checks so far_
+_Updated 2026-11-29 19:37 Chicago time · 325 checks so far_
 
 **BUY** — Lowest price the bot has ever seen: $429 (Thu Jan 21 – Mon Jan 25 on Icelandair).
 
@@ -15,16 +15,16 @@ _Updated 2026-11-29 18:37 Chicago time · 324 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Dec 2 | $1,511 Icelandair | — | — | — | — |
-| Dec 9 | $1,259 Icelandair | $527 United | $1,259 Icelandair | — | $1,260 United |
-| Dec 16 | — | — | $1,716 Icelandair | — | $1,429 Icelandair |
-| Dec 23 | $816 Icelandair | $816 Icelandair | $816 Icelandair | — | — |
-| Dec 30 | — | $1,372 United | — | — | — |
-| Jan 6 | $798 Icelandair | — | $783 Icelandair | — | $798 Icelandair |
-| Jan 13 | — | — | $585 Icelandair | $791 Icelandair | — |
-| Jan 20 | — | — | — | $429 Icelandair | — |
-| Jan 27 | — | — | $429 Icelandair | $429 Icelandair | — |
-| Feb 3 | — | — | $570 Icelandair | $429 Icelandair | $632 Icelandair |
+| Dec 2 | $1,431 Icelandair | $527 United | $1,511 Icelandair | $1,339 Icelandair | $1,059 United |
+| Dec 9 | $1,259 Icelandair | $527 United | — | — | — |
+| Dec 16 | — | $856 United | $1,716 Icelandair | — | $1,429 Icelandair |
+| Dec 23 | $816 Icelandair | — | $816 Icelandair | $816 Icelandair | $1,326 Icelandair |
+| Dec 30 | — | — | — | — | — |
+| Jan 6 | — | $806 Icelandair | $783 Icelandair | $791 Icelandair | $798 Icelandair |
+| Jan 13 | — | — | $585 Icelandair | — | — |
+| Jan 20 | — | — | — | $429 Icelandair | $632 Icelandair |
+| Jan 27 | — | — | — | $429 Icelandair | — |
+| Feb 3 | — | — | $570 Icelandair | $429 Icelandair | — |
 | Feb 10 | — | — | $570 Icelandair | $570 Icelandair | $600 Icelandair |
 | Feb 17 | — | $448 Icelandair | $429 Icelandair | — | $429 Icelandair |
 | Feb 24 | $429 Icelandair | $429 Icelandair | $429 Icelandair | — | — |
