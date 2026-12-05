@@ -1,13 +1,13 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2026-12-04 19:37 Chicago time · 445 checks so far_
+_Updated 2026-12-04 20:37 Chicago time · 446 checks so far_
 
 **DEAL** — 1 fare is 15%+ below usual — best: Fri Apr 30 – Wed May 5 on Icelandair at $559.
 
 | | |
 |---|---|
-| **Cheapest trip now** | **$496** · Thu Jan 28 – Sun Jan 31 on Icelandair |
+| **Cheapest trip now** | **$496** · Wed Feb 17 – Sun Feb 21 on Icelandair |
 | All-time low | $429 on 2026-11-19 12:37 |
 | Typical cheapest | $429 |
 
@@ -15,16 +15,16 @@ _Updated 2026-12-04 19:37 Chicago time · 445 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Dec 9 | — | — | $1,259 Icelandair | — | $1,183 United |
-| Dec 16 | $1,591 Icelandair | — | — | — | $1,716 Icelandair |
-| Dec 23 | $1,111 Icelandair | — | — | — | — |
-| Dec 30 | $3,306 Icelandair | $1,490 United | — | — | $1,066 Icelandair |
-| Jan 6 | $834 Icelandair | $834 Icelandair | — | — | $884 Icelandair |
-| Jan 13 | — | — | — | — | — |
+| Dec 9 | — | $527 United | — | — | — |
+| Dec 16 | $1,591 Icelandair | — | $1,796 Icelandair | $1,649 Icelandair | $1,716 Icelandair |
+| Dec 23 | $1,111 Icelandair | $1,116 United | — | $779 Icelandair | $1,354 Icelandair |
+| Dec 30 | — | — | — | — | — |
+| Jan 6 | $834 Icelandair | — | — | — | — |
+| Jan 13 | — | — | $619 Icelandair | — | — |
 | Jan 20 | — | — | — | — | — |
-| Jan 27 | — | — | $496 Icelandair | $496 Icelandair | $666 Icelandair |
-| Feb 3 | — | — | $496 Icelandair | — | $666 Icelandair |
-| Feb 10 | — | — | — | — | $634 Icelandair |
+| Jan 27 | — | — | — | — | $666 Icelandair |
+| Feb 3 | — | — | — | — | — |
+| Feb 10 | — | — | — | — | — |
 | Feb 17 | $496 Icelandair | $604 Icelandair | — | $604 Icelandair | — |
 | Feb 24 | $604 Icelandair | — | — | $521 Icelandair | $644 Icelandair |
 | Mar 3 | $546 Icelandair | $546 Icelandair | — | — | — |
