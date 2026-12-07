@@ -1,13 +1,13 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2026-12-07 03:37 Chicago time · 501 checks so far_
+_Updated 2026-12-07 04:37 Chicago time · 502 checks so far_
 
-**DEAL** — 2 fares are 15%+ below usual — best: Thu Dec 31 – Sun Jan 3 on Icelandair at $1,353.
+**WAIT** — 82% of past checks had a cheaper trip; the low is $429.
 
 | | |
 |---|---|
-| **Cheapest trip now** | **$495** · Thu Jan 21 – Sun Jan 24 on Icelandair |
+| **Cheapest trip now** | **$520** · Wed Feb 24 – Mon Mar 1 on Icelandair |
 | All-time low | $429 on 2026-11-19 12:37 |
 | Typical cheapest | $429 |
 
@@ -15,16 +15,16 @@ _Updated 2026-12-07 03:37 Chicago time · 501 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Dec 9 | $1,338 Icelandair | $1,510 Icelandair | $1,258 Icelandair | $1,430 Icelandair | $1,393 United |
-| Dec 16 | $1,510 Icelandair | — | $1,715 Icelandair | — | — |
-| Dec 23 | $1,190 Icelandair | — | — | — | — |
-| Dec 30 | $1,488 Icelandair | $1,396 United | $1,353 Icelandair | — | $1,065 Icelandair |
+| Dec 9 | — | — | — | — | — |
+| Dec 16 | — | — | — | — | — |
+| Dec 23 | — | $1,115 United | — | — | — |
+| Dec 30 | — | — | — | — | — |
 | Jan 6 | — | — | — | — | — |
 | Jan 13 | — | — | — | — | — |
-| Jan 20 | — | — | $495 Icelandair | — | — |
+| Jan 20 | — | — | — | — | — |
 | Jan 27 | — | — | — | — | — |
 | Feb 3 | — | — | — | — | — |
-| Feb 10 | — | — | $603 Icelandair | — | — |
+| Feb 10 | — | — | — | — | — |
 | Feb 17 | — | — | — | — | — |
 | Feb 24 | — | $520 Icelandair | — | — | — |
 | Mar 3 | — | — | — | — | — |
@@ -40,10 +40,5 @@ _Updated 2026-12-07 03:37 Chicago time · 501 checks so far_
 | May 12 | — | — | — | — | — |
 | May 19 | — | — | — | — | — |
 | May 26 | — | — | — | — | — |
-
-## 🔥 Deals
-
-- **$1,353 on Icelandair** — Thu Dec 31 – Sun Jan 3 (57% below its typical $3,171)
-- **$1,488 on Icelandair** — Wed Dec 30 – Sun Jan 3 (55% below its typical $3,291)
 
 **Website:** see README → "Turn on the website" for the interactive dashboard.
