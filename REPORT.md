@@ -1,7 +1,7 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2026-12-08 22:37 Chicago time · 544 checks so far_
+_Updated 2026-12-08 23:37 Chicago time · 545 checks so far_
 
 **DEAL** — 1 fare is 15%+ below usual — best: Thu Dec 24 – Sun Dec 27 on Icelandair at $545.
 
@@ -15,16 +15,16 @@ _Updated 2026-12-08 22:37 Chicago time · 544 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Dec 9 | — | $1,510 Icelandair | $1,258 Icelandair | $1,430 Icelandair | $1,394 United |
-| Dec 16 | $1,648 Icelandair | — | $1,648 Icelandair | $1,590 Icelandair | $1,973 Icelandair |
-| Dec 23 | — | $1,145 United | $545 Icelandair | $778 Icelandair | — |
-| Dec 30 | — | $1,459 United | — | — | $1,065 Icelandair |
-| Jan 6 | — | — | $853 Icelandair | — | — |
-| Jan 13 | — | — | — | — | $882 Icelandair |
-| Jan 20 | — | — | $495 Icelandair | — | — |
-| Jan 27 | — | — | — | $495 Icelandair | — |
-| Feb 3 | — | — | $495 Icelandair | — | — |
-| Feb 10 | — | — | — | $603 Icelandair | — |
+| Dec 9 | $1,338 Icelandair | $1,510 Icelandair | $1,258 Icelandair | $1,430 Icelandair | $1,394 United |
+| Dec 16 | — | — | $1,648 Icelandair | — | $1,973 Icelandair |
+| Dec 23 | — | $1,145 United | $545 Icelandair | $778 Icelandair | $1,488 Icelandair |
+| Dec 30 | — | $1,459 United | — | — | — |
+| Jan 6 | $868 Icelandair | $805 Icelandair | $853 Icelandair | $790 Icelandair | $772 Icelandair |
+| Jan 13 | — | — | $695 Icelandair | $695 Icelandair | $882 Icelandair |
+| Jan 20 | — | — | $495 Icelandair | $495 Icelandair | $748 Icelandair |
+| Jan 27 | — | — | $495 Icelandair | $495 Icelandair | $663 Icelandair |
+| Feb 3 | — | — | $495 Icelandair | — | $663 Icelandair |
+| Feb 10 | — | — | $603 Icelandair | $603 Icelandair | $633 Icelandair |
 | Feb 17 | — | — | — | — | — |
 | Feb 24 | $603 Icelandair | $520 Icelandair | — | — | — |
 | Mar 3 | — | — | — | — | — |
