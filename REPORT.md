@@ -1,13 +1,13 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2026-12-08 23:37 Chicago time · 545 checks so far_
+_Updated 2026-12-09 00:37 Chicago time · 546 checks so far_
 
-**DEAL** — 1 fare is 15%+ below usual — best: Thu Dec 24 – Sun Dec 27 on Icelandair at $545.
+**DEAL** — 1 fare is 15%+ below usual — best: Thu Dec 24 – Sun Dec 27 on Icelandair at $546.
 
 | | |
 |---|---|
-| **Cheapest trip now** | **$495** · Thu Jan 21 – Sun Jan 24 on Icelandair |
+| **Cheapest trip now** | **$496** · Thu Jan 21 – Sun Jan 24 on Icelandair |
 | All-time low | $429 on 2026-11-19 12:37 |
 | Typical cheapest | $429 |
 
@@ -15,34 +15,34 @@ _Updated 2026-12-08 23:37 Chicago time · 545 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Dec 9 | $1,338 Icelandair | $1,510 Icelandair | $1,258 Icelandair | $1,430 Icelandair | $1,394 United |
-| Dec 16 | — | — | $1,648 Icelandair | — | $1,973 Icelandair |
-| Dec 23 | — | $1,145 United | $545 Icelandair | $778 Icelandair | $1,488 Icelandair |
-| Dec 30 | — | $1,459 United | — | — | — |
-| Jan 6 | $868 Icelandair | $805 Icelandair | $853 Icelandair | $790 Icelandair | $772 Icelandair |
-| Jan 13 | — | — | $695 Icelandair | $695 Icelandair | $882 Icelandair |
-| Jan 20 | — | — | $495 Icelandair | $495 Icelandair | $748 Icelandair |
-| Jan 27 | — | — | $495 Icelandair | $495 Icelandair | $663 Icelandair |
-| Feb 3 | — | — | $495 Icelandair | — | $663 Icelandair |
-| Feb 10 | — | — | $603 Icelandair | $603 Icelandair | $633 Icelandair |
-| Feb 17 | — | — | — | — | — |
-| Feb 24 | $603 Icelandair | $520 Icelandair | — | — | — |
-| Mar 3 | — | — | — | — | — |
-| Mar 10 | — | — | — | — | — |
-| Mar 17 | — | — | — | $693 Icelandair | — |
-| Mar 24 | — | — | $833 Icelandair | — | — |
-| Mar 31 | — | $618 Icelandair | — | $618 Icelandair | — |
-| Apr 7 | — | — | — | — | — |
-| Apr 14 | — | — | — | — | $545 Icelandair |
-| Apr 21 | — | — | $545 Icelandair | — | — |
-| Apr 28 | $558 Icelandair | — | $631 Icelandair | $631 Icelandair | $631 Icelandair |
-| May 5 | $621 Icelandair | — | $631 Icelandair | — | — |
-| May 12 | — | — | $693 Icelandair | — | — |
-| May 19 | — | $683 Icelandair | — | — | — |
-| May 26 | — | — | — | — | — |
+| Dec 9 | — | — | $1,259 Icelandair | $1,431 Icelandair | $1,511 Icelandair |
+| Dec 16 | $1,649 Icelandair | $926 United | $1,649 Icelandair | $1,591 Icelandair | $1,974 Icelandair |
+| Dec 23 | $1,191 Icelandair | $1,146 United | $546 Icelandair | $779 Icelandair | $1,489 Icelandair |
+| Dec 30 | — | $1,460 United | — | — | $1,066 Icelandair |
+| Jan 6 | $869 Icelandair | $806 Icelandair | $854 Icelandair | $791 Icelandair | $772 Icelandair |
+| Jan 13 | — | — | $696 Icelandair | $696 Icelandair | $882 Icelandair |
+| Jan 20 | — | — | $496 Icelandair | $496 Icelandair | $748 Icelandair |
+| Jan 27 | — | — | $496 Icelandair | $496 Icelandair | $663 Icelandair |
+| Feb 3 | — | — | $496 Icelandair | $496 Icelandair | $663 Icelandair |
+| Feb 10 | — | — | $604 Icelandair | $604 Icelandair | $634 Icelandair |
+| Feb 17 | $496 Icelandair | $604 Icelandair | — | $604 Icelandair | $604 Icelandair |
+| Feb 24 | $604 Icelandair | — | $604 Icelandair | $521 Icelandair | $644 Icelandair |
+| Mar 3 | $546 Icelandair | — | — | $546 Icelandair | — |
+| Mar 10 | $861 Icelandair | — | $944 Icelandair | $629 Icelandair | $721 Icelandair |
+| Mar 17 | $546 Icelandair | — | $694 Icelandair | — | $861 Icelandair |
+| Mar 24 | $721 Icelandair | $679 Icelandair | $834 Icelandair | $786 Icelandair | $644 Icelandair |
+| Mar 31 | $546 Icelandair | $619 Icelandair | $546 Icelandair | $619 Icelandair | $546 Icelandair |
+| Apr 7 | $546 Icelandair | — | $629 Icelandair | $629 Icelandair | $609 Icelandair |
+| Apr 14 | $546 Icelandair | — | $546 Icelandair | $546 Icelandair | $546 Icelandair |
+| Apr 21 | $546 Icelandair | $546 Icelandair | $546 Icelandair | $546 Icelandair | $546 Icelandair |
+| Apr 28 | $559 Icelandair | $559 Icelandair | $632 Icelandair | — | $632 Icelandair |
+| May 5 | $622 Icelandair | $622 Icelandair | $632 Icelandair | $632 Icelandair | $694 Icelandair |
+| May 12 | $663 United | — | $694 Icelandair | — | — |
+| May 19 | — | $684 Icelandair | — | — | — |
+| May 26 | $684 Icelandair | $684 Icelandair | $883 United | — | $769 Icelandair |
 
 ## 🔥 Deals
 
-- **$545 on Icelandair** — Thu Dec 24 – Sun Dec 27 (33% below its typical $816)
+- **$546 on Icelandair** — Thu Dec 24 – Sun Dec 27 (33% below its typical $816)
 
 **Website:** see README → "Turn on the website" for the interactive dashboard.
