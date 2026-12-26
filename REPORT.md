@@ -1,7 +1,7 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2026-12-26 10:37 Chicago time · 964 checks so far_
+_Updated 2026-12-26 11:37 Chicago time · 965 checks so far_
 
 **WAIT** — 75% of past checks had a cheaper trip; the low is $429.
 
@@ -15,15 +15,15 @@ _Updated 2026-12-26 10:37 Chicago time · 964 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Dec 30 | — | — | — | — | — |
-| Jan 6 | — | — | — | — | — |
-| Jan 13 | — | — | — | — | — |
-| Jan 20 | — | — | — | — | — |
+| Dec 30 | — | $2,065 United | — | — | — |
+| Jan 6 | $1,476 Icelandair | — | — | — | — |
+| Jan 13 | — | — | $1,160 Icelandair | $1,445 Icelandair | — |
+| Jan 20 | — | — | $520 Icelandair | — | $748 Icelandair |
 | Jan 27 | — | — | — | — | — |
-| Feb 3 | — | — | — | — | — |
-| Feb 10 | — | — | — | — | — |
+| Feb 3 | — | — | $740 Icelandair | $618 Icelandair | — |
+| Feb 10 | — | — | — | $618 Icelandair | — |
 | Feb 17 | — | — | — | — | — |
-| Feb 24 | — | — | — | — | — |
+| Feb 24 | — | $545 Icelandair | — | — | $643 Icelandair |
 | Mar 3 | — | — | — | — | — |
 | Mar 10 | — | — | — | — | — |
 | Mar 17 | — | — | — | — | — |
