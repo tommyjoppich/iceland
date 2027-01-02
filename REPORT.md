@@ -1,13 +1,13 @@
 # 🇮🇸 Chicago ⇄ Reykjavik fare tracker
 
 United & Icelandair · regular Economy · Wed→Sun, Wed→Mon, Thu→Sun, Thu→Mon, Fri→Wed (leave after 6 PM) · up to 1 stop · through May 2027
-_Updated 2027-01-01 22:37 Chicago time · 1120 checks so far_
+_Updated 2027-01-01 23:37 Chicago time · 1121 checks so far_
 
-**WAIT** — 96% of past checks had a cheaper trip; the low is $429.
+**WAIT** — 72% of past checks had a cheaper trip; the low is $429.
 
 | | |
 |---|---|
-| **Cheapest trip now** | **$712** · Thu Feb 25 – Mon Mar 1 on Icelandair |
+| **Cheapest trip now** | **$522** · Thu Jan 21 – Sun Jan 24 on Icelandair |
 | All-time low | $429 on 2026-11-19 12:37 |
 | Typical cheapest | $495 |
 
@@ -15,16 +15,16 @@ _Updated 2027-01-01 22:37 Chicago time · 1120 checks so far_
 
 | Weekend | Wed→Sun | Wed→Mon | Thu→Sun | Thu→Mon | Fri→Wed |
 |---|---|---|---|---|---|
-| Jan 6 | — | — | — | — | — |
-| Jan 13 | — | — | — | — | — |
-| Jan 20 | — | — | — | — | — |
-| Jan 27 | — | — | — | — | — |
-| Feb 3 | — | — | — | — | — |
-| Feb 10 | — | — | — | — | — |
-| Feb 17 | — | — | — | — | — |
-| Feb 24 | — | — | — | — | — |
-| Mar 3 | — | — | — | — | — |
-| Mar 10 | — | — | — | — | — |
+| Jan 6 | $1,512 Icelandair | $1,512 Icelandair | $1,797 Icelandair | $1,797 Icelandair | $1,717 Icelandair |
+| Jan 13 | — | — | — | $1,545 Icelandair | $949 Icelandair |
+| Jan 20 | — | — | $522 Icelandair | $522 Icelandair | $774 Icelandair |
+| Jan 27 | — | — | $522 Icelandair | — | — |
+| Feb 3 | — | — | $742 Icelandair | $620 Icelandair | $774 Icelandair |
+| Feb 10 | — | — | $620 Icelandair | $727 Icelandair | $635 Icelandair |
+| Feb 17 | $742 Icelandair | $727 Icelandair | $620 Icelandair | $605 Icelandair | $522 Icelandair |
+| Feb 24 | $547 Icelandair | $630 Icelandair | — | $712 Icelandair | — |
+| Mar 3 | $712 Icelandair | $630 Icelandair | $712 Icelandair | $630 Icelandair | $645 Icelandair |
+| Mar 10 | $757 Icelandair | $712 Icelandair | $757 Icelandair | $712 Icelandair | $722 Icelandair |
 | Mar 17 | — | — | — | — | — |
 | Mar 24 | — | — | — | — | — |
 | Mar 31 | — | — | — | — | — |
